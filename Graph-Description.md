@@ -13,7 +13,7 @@ The following table describes the essential properties of a graph:
 <tr><td> ontos:access</td><td> [a acl:Authorization; acl:mode acl:Read; acl:owner ...]</td></tr>
 <tr><td> ontos:access</td><td> [a acl:Authorization; acl:mode acl:Write; acl:owner ...]</td></tr>
 <tr><td> sd:graph</td><td> :ourGraphGraph.</td></tr>
-<tr><td rowspan="4"> :ourGraphGraph </td><td> a</td><td> sd:Graph;</td></tr>
+<tr><td rowspan="5"> :ourGraphGraph </td><td> a</td><td> sd:Graph;</td></tr>
 <tr><td> rdfs:label</td><td> “our graph”;</td></tr>
 <tr><td> dc:created</td><td> “yyyy-mm-ddThh:mm:ss”;</td></tr>
 <tr><td> dc:modified</td><td> “yyyy-mm-ddThh:mm:ss”.</td></tr>
