@@ -1,7 +1,7 @@
 Welcome to the GeoKnowGeneratorUI wiki!
 
 * Installation
-* Configuration
+* [Configuration](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration)
 * Required Components
 * Available Components
 * New Component Integration
