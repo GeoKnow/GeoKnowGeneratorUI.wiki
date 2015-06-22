@@ -1,6 +1,8 @@
 ## Setup
 
-To initialise the application the user is only required to navigate to the URL where the application has being deployed and a setup page will be shown, e.g. <http://localhost:8080/generator>. 
+To initialise the application the user is only required to navigate to the URL where the application has being deployed (e.g. <http://localhost:8080/generator>) and a setup page will be shown. 
+
+![setup screen](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/screenshots/setup.png)
 
 The Setup process will:
 * create a system user in Virtuoso,
