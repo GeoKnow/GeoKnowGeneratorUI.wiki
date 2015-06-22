@@ -1,0 +1,4 @@
+
+The GeoKnow generator provides an initial list of public Data Sources accessible in the menu, specifically SPARQL Endpoints for the user to start using. These Data Sources are described using [VoID Vocabulary](http://www.w3.org/TR/void/) and a complementary vocabulary we have defined for the Generator. Besides  providing public SPARQL Endpoints the user can add private Data Sources i.e. additional SPARQL endpoints or Relational Databases. To add a Database the user has to provide the connection details to the database.
+
+![Datasources management](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/screenshots/datasources.png)
