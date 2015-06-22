@@ -1,4 +1,6 @@
 
+***
+
 If you install the Workbench from sources you need to adapt the configuration files. If you installed from the Debian package, these files are already provided to work in the local host, and you can skip this configuration. 
 
 For configuring the Workbench follow:
@@ -38,14 +40,10 @@ Element | Property | Description
 	* **framework-roles-template.ttl**: contains an initial specifications of roles. You can leave this file as is.
 	* **framework-users-template.ttl**: contais the users that will be created at setup, and that can be used to login into the application. You can change the username and paswords and add more users.
 
-Element | Property | Description
-- | - | -
-:admin | foaf:accountName | a user id for the administrator of the LDIW. This user will be created at installation time with admin privileges 
-:admin | lds:password | a password
-:admin | foaf:mbox | an email 
+|Element | Property | Description|
+|-------|-------|-------|
+|:admin | foaf:accountName | a user id for the administrator of the LDIW. This user will be created at installation time with admin privileges |
+|:admin | lds:password | a password|
+|:admin | foaf:mbox | an email |
 
 	* **framework-datasources-template.ttl**: contains an inital configuration of datasources. 
-
-
-
-
