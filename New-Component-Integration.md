@@ -22,8 +22,21 @@ For adding a new component in the workbench follow next steps:
 		      rdfs:label "NER Tool" ;
 		      lds:serviceUrl <http://localhost:8080/ner-tool/api/> .
 
-2. Create the HTML template and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a HTML template and its controller in the directory his component fits better. For instance the above described NERTool may go in `src/main/webapp/js/workbench/classification-and-enrichment`. The Controller javascript file may use the [ComponentService](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/webapp/js/services/components-service.js) in order to extract the information about the component. 
+2. Add the Routes to the GUI. To enable the restriction access to the component a Rotue Restriction has to be added to the `system-configuration.ttl`. 
 
-3. Add the Routes to the GUI. To enable the restriction access to the component a Rotue Restriction has to be added to the `system-configuration.ttl`. 
+    :NERToolRestriction
+          a     ontos:RouteRestriction;
+          ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
+          ontos:requiresService :NERToolService .
 
-4. Activate the component
+3. Creating a Service. If the application to be added has a REST interface, creating a service to interact with it may be very convenient. If a service file is created, the service has to be also declared in the angular environment in the `src/main/webapp/js/app.js` file, and as well added into the `src/main/webapp/index.html`.
+
+4. Create the HTML template and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a HTML template and its controller in the directory his component fits better. For instance the above described NERTool may go in `src/main/webapp/js/workbench/classification-and-enrichment`. The Controller may use the [ComponentService](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/webapp/js/services/components-service.js) in order to extract the information about the component. 
+
+
+
+route to the angular app. 
+
+5. Deploy the new configuration files. 
+
+5. Activate the component
