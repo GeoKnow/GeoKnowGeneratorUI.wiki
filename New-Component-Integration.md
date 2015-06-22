@@ -24,10 +24,10 @@ For adding a new component in the workbench follow next steps:
 
 2. Add the Routes to the GUI. To enable the restriction access to the component a Rotue Restriction has to be added to the `system-configuration.ttl`. 
 
-      :NERToolRestriction
-        a     ontos:RouteRestriction;
-        ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
-        ontos:requiresService :NERToolService .
+		:NERToolRestriction
+		 a     ontos:RouteRestriction;
+		 ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
+		 ontos:requiresService :NERToolService .
 
 3. If applicable, Create a Service. If the application to be added has a REST interface, creating a service to interact with it may be very convenient. If a service file is created, the service has to be also declared in the angular environment in the `src/main/webapp/js/app.js` file, and as well added into the `src/main/webapp/index.html`.
 
@@ -38,8 +38,7 @@ For adding a new component in the workbench follow next steps:
         ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
         ontos:requiresService :NERToolService .
 
-6. Add the route in the angular app. 
-
+6. Add the route in the angular app. To enable the route in the application, it is required to add a segment in the `src/main/webapp/js/app.js` file with the URL to the template where the GUI is.
 
 5. Deploy the new configuration files. 
 
