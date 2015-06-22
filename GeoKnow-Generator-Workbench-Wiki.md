@@ -17,7 +17,7 @@ The integration of these tools mean that they share the same RDF store, which me
 
 * **Authentication and Role Management.** The workbench provides a proxy-based security model for accessing the workbench and the creation of different roles that will restrict the access to the different components.
 * **Authorisation.** A graph-based security access control allows users to create and configure access control to datasets for the public and/or user specific. 
-* **Job Monitoring.** For some of the software tools, which can have long runtime on large-scale input, the user can execute batch jobs that are configured and observable in a dashboard. This feature was implemented using Spring-batch\footnote{\url{https://github.com/spring-projects/spring-batch-admin}}.
+* **Job Monitoring.** For some of the software tools, which can have long runtime on large-scale input, the user can execute batch jobs that are configured and observable in a dashboard. This feature was implemented using [Spring-batch-admin](https://github.com/spring-projects/spring-batch-admin).
 ** *Data Provenance.** When working with several datasources and different processing stages, it is required to keep information about the provenance of certain triples. Within the workflow processes, the Workbench adds metadata about the tools used to process these data, timestamp, and authors.   
 
 ## Getting Started
