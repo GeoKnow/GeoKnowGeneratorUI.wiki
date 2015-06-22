@@ -4,14 +4,25 @@ The integration of new components in the generator depends on the interfaces off
 * **Web applications**. The component provides all its functionality within an application and has it own user interface. Some communication between the component and the integration application has to be defined, and the user experience is compromised because users have to deal with different interfaces.
 * **Libraries**. If the component is available as a library (e.g. jar), a component interface is required, and in some cases adaptation of communication and data processing is also necessary. 
 
-In any case, in order to integrate components it is required some front-end development. For adding a new component in the workbench follow next steps:
+In any case, in order to integrate components it is required some front-end development with [https://angularjs.org/](AngularJS). For adding a new component in the workbench follow next steps:
 
-1. Describe the component to the configuration file: The components are described using a vocabulary developed within the Linked Data Stack team. [The Linked Data Integration Schema](https://github.com/LinkedDataStack/ldis-schema), provides the vocabulary to describe the services offered by a component, its version, the required data for using it (i.e. user, password, working directories, etc). And a classification within the Linked Data Lifecycle. Thus, the developer has to add into the [system-components.ttl](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/resources/framework-components-template.ttl) the description of the service of the new component to integrate. Therein, the developer can see the different descriptions of existing components and can use one of those as an example. 
+1. Describe the component to the configuration file: The components are described using a vocabulary developed within the Linked Data Stack team. [The Linked Data Integration Schema](https://github.com/LinkedDataStack/ldis-schema), provides the vocabulary to describe the services offered by a component, its version, the required data for using it (i.e. user, password, working directories, etc). And a classification within the Linked Data Lifecycle. Thus, the developer has to add into the [system-components.ttl](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/resources/framework-components-template.ttl) the description of the service of the new component to integrate. Therein, the developer can see the different descriptions of existing components and can use one of those as an example. As an example, we would like to add a component that do Name Entity Extraction. Then, we add a the following description:
+ 
+		:NERTool
+		  a       lds:StackComponent ;
+		  rdfs:label "My NER tool"^^xsd:string ;
+		  lds:providesService :NERToolService ;
+		  foaf:homepage <http://my-ner-tool.example.org> ;
+		  dcterms:hasVersion "1.0"^^xsd:string .
 
-2. Create the GUI 
+		:NERToolService
+		      a       lds:EnrichmentService ;
+		      rdfs:label "NER Tool" ;
+		      lds:serviceUrl <http://localhost:8080/ner-tool/api/> .
+
+2. Create the HTML template and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a directory under the category better fits his component. For instance a component 'src/main/webapp/js/workbench
 
 3. Add the Routes to the GUI
 
 4. Activate the component
-
 
