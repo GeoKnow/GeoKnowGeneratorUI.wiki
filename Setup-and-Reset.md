@@ -1,4 +1,4 @@
-To initialise the application the user is only required to navigate to the URL where the application has being deployed and a setup page will be shown. 
+To initialise the application the user is only required to navigate to the URL where the application has being deployed and a setup page will be shown, e.g. <http://localhost:8080/generator>. 
 
 The application requires a system file at `/etc/generator/` (configured in the web.xml file), with write privileges for creating a init file that will be used as a flag for setting the system up.
 
