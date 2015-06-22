@@ -1,7 +1,12 @@
-For installing the GeoKnow Generator Workbench there are two choices:
+For installing the GeoKnow Generator Workbench you can have a preconfigured system within a debian package, or you can make your own configuration from sources.
 
-* __From Debian package__: The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.linkeddata.org/) repository. It supports the Ubuntu 14.04, 64bit LTS operating system. To install follow [these](http://stack.linkeddata.org/getting-started/geoknow-generator/) instructions. 
-* __Form source__: 
-** Clone this repository,
-** follow the configuration instructions, and 
-** use `maven package` to package the sources in a war file and deploy it on a servlet container. 
+## Installing from the Debian Repository
+
+The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.linkeddata.org/) repository. It supports the Ubuntu 14.04, 64bit LTS operating system. To install follow [these](http://stack.linkeddata.org/getting-started/geoknow-generator/) instructions. 
+
+## Install form source
+
+* Clone this repository,
+* follow the configuration instructions, and 
+* use `maven package` to package the sources in a war file and deploy it on a servlet container. 
+
