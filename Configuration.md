@@ -13,7 +13,7 @@ And then  adapt the configuration files before setting up the application for th
 		
 3. Adapt the framework configuration files located at `src/main/resources`. You need to remove the '-template' word from the file name.
 
-* **framework-configuration-template.ttl**: contains workbench required directories and configuration variables services offered by the workbench. In this file you have to adapt the following properties:
+* **system-configuration-template.ttl**: contains workbench required directories and configuration variables services offered by the workbench. In this file you have to adapt the following properties:
 
 |Element | Property | Description|
 |--------|--------|--------|
@@ -24,7 +24,7 @@ And then  adapt the configuration files before setting up the application for th
 |:EmailService | schema:email | email |
 |:EmailService | ontos:smtpHost | the SMTP URL |
 	
-* **framework-components-template.ttl**: contains configuration of external tools that are integrated in the workbench. In this file you have to provide:
+* **system-components-template.ttl**: contains configuration of external tools that are integrated in the workbench. In this file you have to provide:
 
 |Element | Property | Description|
 |--------| --------|--------|
@@ -39,8 +39,8 @@ And then  adapt the configuration files before setting up the application for th
 |:SpringBatchService | ontos:springBatchAdminJobsDir | the absolute path to the directory where spring batch is saving jobs descriptions, e.g.:“/var/generator/jobs” |
 |?x lds:providesService ?y | lds:serviceUrl | each ?y service has to be configured with the URL where it is installed.|
 
-* **framework-roles-template.ttl**: contains an initial specifications of roles. You can leave this file as is.
-* **framework-users-template.ttl**: contais the users that will be created at setup, and that can be used to login into the application. You can change the username and passwords and add more users.
+* **system-roles-template.ttl**: contains an initial specifications of roles. You can leave this file as is.
+* **system-users-template.ttl**: contais the users that will be created at setup, and that can be used to login into the application. You can change the username and passwords and add more users.
 
 |Element | Property | Description|
 |-------|-------|-------|
@@ -48,4 +48,4 @@ And then  adapt the configuration files before setting up the application for th
 |:admin | lds:password | a password|
 |:admin | foaf:mbox | an email |
 
-* **framework-datasources-template.ttl**: contains an initial configuration of datasources. 
+* **system-datasources-template.ttl**: contains an initial configuration of datasources. 
