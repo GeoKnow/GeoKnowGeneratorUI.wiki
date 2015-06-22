@@ -6,7 +6,8 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 
 ### Install form source
 
-* Clone this repository,
+For installing from sources you can:
+* Clone this repository or download a specific release,
 * follow the [configuration instructions](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration) and 
 * use `maven package` to package the sources in a war file and deploy it on a servlet container. 
 
