@@ -1,7 +1,10 @@
 
-If you install the Workbench from sources you need to adapt the configuration files. If you installed from the Debian package, these files are already provided to work in the local host, and you can skip this configuration. 
+If you install the Workbench from sources you need first to install: 
 
-For configuring the Workbench follow:
+* [Virtuoso 7.1](https://github.com/openlink/virtuoso-opensource) triple store is required for most of the GeoKnow software tools integrated in this Workbench. 
+* [Spring-batch-admin-generatror](https://github.com/GeoKnow/spring-batch-admin). It is used by some components in order to perform batch jobs, such as Limes-Service, ImportRDF and Deer-Service.
+
+And then  adapt the configuration files before setting up the application for the very first time. For configuring the Workbench:
 
 1. Create a directory for the application data e.g. `/var/generator`
 2. This directory have to be writable by the tomcat user, so you have to do something like:
