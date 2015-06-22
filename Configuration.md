@@ -1,6 +1,4 @@
 
-***
-
 If you install the Workbench from sources you need to adapt the configuration files. If you installed from the Debian package, these files are already provided to work in the local host, and you can skip this configuration. 
 
 For configuring the Workbench follow:
@@ -11,7 +9,8 @@ For configuring the Workbench follow:
 		chown -R tomcat:tomcat /var/generator
 		
 3. Adapt the framework configuration files located at src/main/resources. You need to remove the '-template' word from the file name.
-	* **framework-configuration-template.ttl**: contains workbench required directories and variabled configuration and the configuration of services offered by the workbench. In this file you have to provide:
+
+* **framework-configuration-template.ttl**: contains workbench required directories and variabled configuration and the configuration of services offered by the workbench. In this file you have to provide:
 
 |Element | Property | Description|
 |--------|--------|--------|
@@ -22,7 +21,7 @@ For configuring the Workbench follow:
 |:EmailService | schema:email | email |
 |:EmailService | ontos:smtpHost | the SMTP URL |
 	
-	* **framework-components-template.ttl**: contains configuration of external tools that are integrated in the workbench. In this file you have to provide:
+* **framework-components-template.ttl**: contains configuration of external tools that are integrated in the workbench. In this file you have to provide:
 
 |Element | Property | Description|
 |--------| --------|--------|
