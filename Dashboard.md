@@ -1,0 +1,3 @@
+The dashboard gives an overview of existing “data jobs”, which are created within some of the tools such as LIMES or DEER. Each job is presented in a row with its name, creator, the target graph to where the data should be imported, the date of creation, and the next execution date. By clicking on a job, buttons to delete or execute a job but also details about the last executions are shown beneath the main information.
+
+![Workbench Dashboard](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/screenshots/dashboard.png)
