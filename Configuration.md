@@ -10,7 +10,7 @@ For configuring the Workbench follow:
 		
 3. Adapt the framework configuration files located at src/main/resources. You need to remove the '-template' word from the file name.
 
-* **framework-configuration-template.ttl**: contains workbench required directories and variabled configuration and the configuration of services offered by the workbench. In this file you have to provide:
+* **framework-configuration-template.ttl**: contains workbench required directories and configuration variables services offered by the workbench. In this file you have to adapt the following properties:
 
 |Element | Property | Description|
 |--------|--------|--------|
@@ -37,7 +37,7 @@ For configuring the Workbench follow:
 |?x lds:providesService ?y | lds:serviceUrl | each ?y service has to be configured with the URL where it is installed.|
 
 * **framework-roles-template.ttl**: contains an initial specifications of roles. You can leave this file as is.
-* **framework-users-template.ttl**: contais the users that will be created at setup, and that can be used to login into the application. You can change the username and paswords and add more users.
+* **framework-users-template.ttl**: contais the users that will be created at setup, and that can be used to login into the application. You can change the username and passwords and add more users.
 
 |Element | Property | Description|
 |-------|-------|-------|
@@ -45,4 +45,4 @@ For configuring the Workbench follow:
 |:admin | lds:password | a password|
 |:admin | foaf:mbox | an email |
 
-* **framework-datasources-template.ttl**: contains an inital configuration of datasources. 
+* **framework-datasources-template.ttl**: contains an initial configuration of datasources. 
