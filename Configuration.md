@@ -13,14 +13,14 @@ For configuring the Workbench follow:
 3. Adapt the framework configuration files located at src/main/resources. You need to remove the '-template' word from the file name.
 	* **framework-configuration-template.ttl**: contains workbench required directories and variabled configuration and the configuration of services offered by the workbench. In this file you have to provide:
 
-Element | Property | Description
-- | - | -
-:GeoKnowGenerator | ontos:frameworkDataDir | this needs to be the same like created in step 1
-:GeoKnowGenerator | foaf:homepage | is the URL of the application, e.g. <http://localhost:8080/generator> 
-:EmailService | lds:user | the user of the email that is going to be used for the registration 
-:EmailService | lds:password | password 
-:EmailService | schema:email | email 
-:EmailService | ontos:smtpHost | the SMTP URL 
+|Element | Property | Description|
+|--------|--------|--------|
+|:GeoKnowGenerator | ontos:frameworkDataDir | this needs to be the same like created in step 1 |
+|:GeoKnowGenerator | foaf:homepage | is the URL of the application, e.g. <http://localhost:8080/generator> |
+|:EmailService | lds:user | the user of the email that is going to be used for the registration |
+|:EmailService | lds:password | password| 
+|:EmailService | schema:email | email |
+|:EmailService | ontos:smtpHost | the SMTP URL |
 	
 	* **framework-components-template.ttl**: contains configuration of external tools that are integrated in the workbench. In this file you have to provide:
 
