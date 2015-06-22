@@ -25,14 +25,14 @@ The integration of these tools mean that they share the same RDF store, which me
 
 * [Installation](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Installation)
 * [Configuration](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration)
+* [Setting up and System Reset](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup)
 
 ## User Guide
 
-* Setting up and System Reset
-* Graph Management
 * Datasource Management
 * Component Management
 * User Management
+* Dashboard
 
 ## Developers Guide
 
