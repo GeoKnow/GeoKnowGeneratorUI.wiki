@@ -3,12 +3,12 @@ If you install the Workbench from sources you need to adapt the configuration fi
 
 For configuring the Workbench follow:
 
-1. Create a directory for the application data e.g. /var/generator 
+1. Create a directory for the application data e.g. `/var/generator`
 2. This directory have to be writable by the tomcat user, so you have to do something like:
 		
-		chown -R tomcat:tomcat /var/generator
+		chown -R tomcat7:tomcat7 /var/generator
 		
-3. Adapt the framework configuration files located at src/main/resources. You need to remove the '-template' word from the file name.
+3. Adapt the framework configuration files located at `src/main/resources`. You need to remove the '-template' word from the file name.
 
 * **framework-configuration-template.ttl**: contains workbench required directories and configuration variables services offered by the workbench. In this file you have to adapt the following properties:
 
