@@ -4,7 +4,7 @@
 
 ###[Configure](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration)
 
-###[Setup and Reset](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup)
+###[Setup and Reset](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset)
 
 ##[User Guide](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/UsersGuide)
 
