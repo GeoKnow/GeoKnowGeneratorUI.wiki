@@ -22,23 +22,32 @@ For adding a new component in the workbench follow next steps:
 		      rdfs:label "NER Tool" ;
 		      lds:serviceUrl <http://localhost:8080/ner-tool/api/> .
 
-2. Add the Routes to the GUI. To enable the restriction access to the component a Rotue Restriction has to be added to the `system-configuration.ttl`. 
+To describe the service is important to define a type within the Linked Data schema. The available types are described in the [schema](https://github.com/LinkedDataStack/ldis-schema). 
+
+2. In the same system-components.ttl file, add the Routes to the GUI. To enable the restriction access to the component a Route Restriction, this is used to control the access to the tools. 
 
 		:NERToolRestriction
 		 a     ontos:RouteRestriction;
 		 ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
 		 ontos:requiresService :NERToolService .
 
-3. If applicable, Create a Service. If the application to be added has a REST interface, creating a service to interact with it may be very convenient. If a service file is created, the service has to be also declared in the angular environment in the `src/main/webapp/js/app.js` file, and as well added into the `src/main/webapp/index.html`.
+3. If applicable, create a `mytool-service.js`. If the application to be integrated has a REST interface, creating a service to interact with it may be very convenient. If a service file is created, the service has to be also declared in the angular environment in the `src/main/webapp/js/app.js` file, and as well added into the `src/main/webapp/index.html`.
 
-4. Create the HTML template and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a HTML template and its controller in the directory his component fits better. For instance the above described NERTool may go in `src/main/webapp/js/workbench/classification-and-enrichment`. The Controller may use the [ComponentService](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/webapp/js/services/components-service.js) in order to extract the information about the component. 
+4. Create the GUIe and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a HTML template and its controller in the directory-category his component fits better. For instance the above described NERTool may go in `src/main/webapp/js/workbench/classification-and-enrichment`. The Controller may use the [ComponentService](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/webapp/js/services/components-service.js) in order to extract the information about the component. 
 
       :NERToolRestriction
         a     ontos:RouteRestriction;
         ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
         ontos:requiresService :NERToolService .
 
-6. Add the route in the angular app. To enable the route in the application, it is required to add a segment in the `src/main/webapp/js/app.js` file with the URL to the template where the GUI is.
+6. Add the route in the angular application. To enable the route in the application, it is required to add a segment in the `src/main/webapp/js/app.js` file with the URL to the template where the GUI is. You may look into this file and will add a line like:
+
+      .when('/workbench/classification-and-enrichment/my-tool', 'workbench.my-tool')
+      ...
+      .segment('my-tool', {
+                    templateUrl: 'js/workbench/classification-and-enrichment/my-tool.html' })
+      ...
+
 
 5. Deploy the new configuration files. 
 
