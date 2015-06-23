@@ -33,12 +33,7 @@ To describe the service is important to define a type within the Linked Data sch
 
 3. If applicable, create a `mytool-service.js`. If the application to be integrated has a REST interface, creating a service to interact with it may be very convenient. If a service file is created, the service has to be also declared in the angular environment in the `src/main/webapp/js/app.js` file, and as well added into the `src/main/webapp/index.html`.
 
-4. Create the GUIe and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a HTML template and its controller in the directory-category his component fits better. For instance the above described NERTool may go in `src/main/webapp/js/workbench/classification-and-enrichment`. The Controller may use the [ComponentService](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/webapp/js/services/components-service.js) in order to extract the information about the component. 
-
-      :NERToolRestriction
-        a     ontos:RouteRestriction;
-        ontos:route "/workbench/classification-and-enrichment/ner-tool"^^xsd:string;
-        ontos:requiresService :NERToolService .
+4. Create the GUIe and Controller. The GUIs for each integrated component are under the [/src/main/webapp/js/workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/tree/master/src/main/webapp/js/workbench) directory. The developer may add a HTML template and its controller in the directory-category his component fits better. For instance the above described NERTool may go in `src/main/webapp/js/workbench/classification-and-enrichment`, and a `my-tool-controller.js` file may be placed there together with the `my-tool.html` file.  The Controller may use the [ComponentService](https://github.com/GeoKnow/GeoKnowGeneratorUI/blob/master/src/main/webapp/js/services/components-service.js) in order to extract the information about the component, ant the service created in the step 3 (if any).
 
 6. Add the route in the angular application. To enable the route in the application, it is required to add a segment in the `src/main/webapp/js/app.js` file with the URL to the template where the GUI is. You may look into this file and will add a line like:
 
@@ -48,7 +43,6 @@ To describe the service is important to define a type within the Linked Data sch
                     templateUrl: 'js/workbench/classification-and-enrichment/my-tool.html' })
       ...
 
+7. Deploy the new configuration files. 
 
-5. Deploy the new configuration files. 
-
-5. Activate the component
+8. Activate the component
