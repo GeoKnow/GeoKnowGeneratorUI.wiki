@@ -44,11 +44,11 @@ For adding a new component in the workbench follow next steps:
 
 6. Add the route in the angular application. To enable the route in the application, it is required to add a segment in the `src/main/webapp/js/app.js` file with the URL to the template where the GUI is. You may look into this file and will add a line like:
 
-      .when('/workbench/classification-and-enrichment/my-tool', 'workbench.my-tool')
-      ...
-      .segment('my-tool', {
-                    templateUrl: 'js/workbench/classification-and-enrichment/my-tool.html' })
-      ...
+		 .when('/workbench/classification-and-enrichment/my-tool', 'workbench.my-tool')
+		 ...
+		 .segment('my-tool', {
+		 templateUrl: 'js/workbench/classification-and-enrichment/my-tool.html' })
+		 ...
 
 7. Deploy the new configuration files. For the new configuration files to take effect, it is required to setup the Workbench again, but without reseting it. Follow the instructions [here](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#reset), but don't check the reset option. 
 
