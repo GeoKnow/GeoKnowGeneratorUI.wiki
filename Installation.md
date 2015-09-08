@@ -11,3 +11,16 @@ For installing from sources you can:
 * follow the [configuration instructions](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration) and 
 * use `maven package` to package the sources in a war file and deploy it on a servlet container. 
 
+### Tomcat Java Memory
+
+It is required that you increase your Java heap memory in tomcat. You need to edit the default tomcat configuration:
+
+		sudo gedit /etc/default/tomcat7
+
+and set the following JAVA_OPTS:
+
+		JAVA_OPTS="-Djava.awt.headless=true -Xmx1g -XX:+UseConcMarkSweepGC"
+
+and restart tomcat:
+
+		sudo service tomcat7 restart
