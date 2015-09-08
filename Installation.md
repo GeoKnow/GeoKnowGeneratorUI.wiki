@@ -2,7 +2,14 @@ For installing the GeoKnow Generator Workbench you can have a preconfigured syst
 
 ### Installing from the Debian Repository
 
-The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.linkeddata.org/) repository. It supports the Ubuntu 14.04, 64bit LTS operating system. To install follow [these](http://stack.linkeddata.org/getting-started/geoknow-generator/) instructions. 
+The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.linkeddata.org/) repository. It supports the Ubuntu 14.04, 64bit LTS operating system. You need to install repository distribution described [here](http://stack.linkeddata.org/getting-started/installing-components/). Then, you need to install the components as follows:
+
+1. Virtuoso, set super user as dba/dba preferaby, as the workbench has these creedencials precinfigured, otherwise you may requre to configure the workbench later:
+
+		# install virtioso with dba/dba as user/password
+		sudo apt-get install virtuoso-opensource
+
+ 
 
 ### Install form source
 
