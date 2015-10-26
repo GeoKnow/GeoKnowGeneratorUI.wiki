@@ -10,16 +10,19 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 		sudo apt-get install virtuoso-opensource
 
 2. FAGI-GIS
+
 		# installing FAGI
 		sudo apt-get install fagi-common
 		sudo apt-get install fagi-gis
 		sudo apt-get install fagi-gis-service
 
 3. FACETE2 : Facete2 is installed separately because it requires input from the user to define user/password for the postgres database that is used for??
+
 		# installing FACETE2
 		sudo apt-get install facete2
 
 4. Sparqlify: Sparqlify is installed separately because it requires input from the user to define user/password for the postgres database that is used for??
+
 		# installing Sparqlify
 		sudo apt-get install sparqlify
 
