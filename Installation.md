@@ -2,12 +2,31 @@ For installing the GeoKnow Generator Workbench you can have a preconfigured syst
 
 ### Installing from the Debian Repository
 
-The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.linkeddata.org/) repository. It supports the Ubuntu 14.04, 64bit LTS operating system. You need to install repository distribution described [here](http://stack.linkeddata.org/getting-started/installing-components/). Then, you need to install the components as follows:
+The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.linkeddata.org/) repository. It supports the Ubuntu 14.04, 64bit LTS operating system. You need to install repository distribution described [here](http://stack.linkeddata.org/getting-started/installing-components/). Then, you need to install the components in the following order:
 
 1. Virtuoso, set super user as dba/dba preferaby, as the workbench has these creedencials precinfigured, otherwise you may requre to configure the workbench later:
 
 		# install virtioso with dba/dba as user/password
 		sudo apt-get install virtuoso-opensource
+
+2. FAGI-GIS
+		# installing FAGI
+		sudo apt-get install fagi-common
+		sudo apt-get install fagi-gis
+		sudo apt-get install fagi-gis-service
+
+3. FACETE2 : Facete2 is installed separately because it requires input from the user to define user/password for the postgres database that is used for??
+		# installing FACETE2
+		sudo apt-get install facete2
+
+4. Sparqlify: Sparqlify is installed separately because it requires input from the user to define user/password for the postgres database that is used for??
+		# installing Sparqlify
+		sudo apt-get install sparqlify
+
+5. GeoKnow Generator: this package will install: spring-batch-admin-geoknow, coevolution-debian-package, limes-service, deer-service, triplegeo-service, and esta-ld
+
+		# installing the geoknow generator workbench
+		sudo apt-get install geoknow-generator-ui
 
  
 
