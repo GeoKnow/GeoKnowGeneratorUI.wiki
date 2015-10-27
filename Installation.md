@@ -24,7 +24,7 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 4. Sparqlify: Sparqlify is installed separately because it requires input from the user to define user/password for the postgres database that is used for??
 
 		# installing Sparqlify
-		sudo apt-get install sparqlify-tomcat-common
+		sudo apt-get install sparqlify-tomcat7
 
 5. GeoKnow Generator: this package will install: spring-batch-admin-geoknow, coevolution-debian-package, limes-service, deer-service, triplegeo-service, and esta-ld
 
