@@ -42,13 +42,13 @@ For installing from sources you can:
 
 ### Tomcat Java Memory
 
-It is required that you increase your Java heap memory in tomcat. You need to edit the default tomcat configuration:
+It is required that you increase your Java heap memory in tomcat. We recommend to use 2Gb of memory since several applications are using tomcat. You need to edit the default tomcat configuration:
 
 		sudo gedit /etc/default/tomcat7
 
 and set the following JAVA_OPTS:
 
-		JAVA_OPTS="-Djava.awt.headless=true -Xmx1g -XX:+UseConcMarkSweepGC"
+		JAVA_OPTS="-Djava.awt.headless=true -Xmx2g -XX:+UseConcMarkSweepGC"
 
 and restart tomcat:
 
