@@ -12,7 +12,7 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 2. FAGI-GIS
 
 		# installing FAGI
-		sudo apt-get install fagi-common
+		sudo apt-get install fagi-gis-common
 		sudo apt-get install fagi-gis
 		sudo apt-get install fagi-gis-service
 
