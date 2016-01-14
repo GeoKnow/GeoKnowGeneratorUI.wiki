@@ -35,6 +35,10 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 
 7. Now the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
 
+8. Restart tomcat in order that Workbench dependencies are correctly reloaded
+
+9. Now you can login to with admin/generatorfinal
+
 ### Install form source
 
 This installation will only install the Workbench web application, you are required to install the dependencies first.
