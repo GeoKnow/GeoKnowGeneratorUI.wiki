@@ -31,7 +31,9 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 		# installing the geoknow generator workbench
 		sudo apt-get install geoknow-generator-ui
 
-6. Now the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
+6. increase the java memory as described [here](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Installation#tomcat-java-memory)
+
+7. Now the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
 
 ### Install form source
 
@@ -58,7 +60,8 @@ For installing from sources you can:
 1. Clone this repository or download a specific release,
 2. follow the [configuration instructions](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration) and 
 4. use `maven package` to package the sources in a war file and deploy it on a servlet container. 
-5. once the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
+5. increase the java memory as described [here](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Installation#tomcat-java-memory)
+6. once the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
 
 ### Tomcat Java Memory
 
