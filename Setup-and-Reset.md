@@ -11,8 +11,6 @@ The Setup process will:
 * initialise system graphs,
 * and create a init.txt flag file in the `ontos:frameworkDataDir` directory (e.g. `/var/generator/`)
 
-If this is the very first time you setup the workbench, you may need to reinitialize tomcat in order that dependencies are loaded correctly.
-
 ## Reset
 
 To reset the application for taking into account a new configuration, you just need to delete the `init.txt`, and repeat the setup process again, but this time, check on the reset option. The reset process will delete all users and system graphs and create a new ones, as defined in the configuration files. 
