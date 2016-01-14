@@ -35,13 +35,14 @@ The GeoKnow Generator UI is available in the [Linked Data Stack](http://stack.li
 
 ### Install form source
 
-This installation will only install the Workbench web application, you are required to install the dependencies first:
-Mandatory:
+This installation will only install the Workbench web application, you are required to install the dependencies first.
+
+Mandatory dependencies:
 * [Virtuoso-opensource](https://github.com/openlink/virtuoso-opensource) as the main RDF triple store and security grapm management.
 * [spring-batch-admin-geoknow](https://github.com/GeoKnow/spring-batch-admin/tree/master/spring-batch-admin-geoknow)
 * [Coevolution](https://github.com/GeoKnow/Coevolution) for data versioning and repair.
 
-Optional:
+Optional dependencies:
 * [Limes-Service](https://github.com/GeoKnow/LIMES-Service) for iterlinking data.
 * [Facete](https://github.com/GeoKnow/Facete2), a faceted browser.
 * [Sparqlify](https://github.com/AKSW/Sparqlify), a SPARQL-SQL rewriter.
@@ -53,10 +54,11 @@ Optional:
 
 
 For installing from sources you can:
+
 1. Clone this repository or download a specific release,
 2. follow the [configuration instructions](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Configuration) and 
-3. use `maven package` to package the sources in a war file and deploy it on a servlet container. 
-4. once the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
+4. use `maven package` to package the sources in a war file and deploy it on a servlet container. 
+5. once the software is installed, now you need to [setup the workbench](https://github.com/GeoKnow/GeoKnowGeneratorUI/wiki/Setup-and-Reset#setup). 
 
 ### Tomcat Java Memory
 
